@@ -1,0 +1,13 @@
+project_id,project_name,client_name,practice_area,contract_type,project_manager,nte_amount,billed_to_date,remaining,pct_consumed,ceiling_status
+P-2026-101,Stormwater Master Plan Update,Contra Costa Flood Control,Water Resources,T&M,D. Alvarez,180000.0,174208.38,5791.62,96.8,Watch (>85%)
+P-2026-102,Trash Capture Device Program,City of Livermore,Civil Infrastructure,T&M,S. Nakamura,180000.0,123973.07,56026.93,68.9,OK
+P-2026-103,MS4 Permit Compliance Support,Zone 7 Water Agency,Stormwater,Fixed Fee,D. Alvarez,240000.0,137845.0,102155.0,57.4,OK
+P-2026-104,Creek Channel Hydraulic Study,City of San Ramon,Stormwater,Cost Plus,J. Whitfield,120000.0,98978.0,21022.0,82.5,OK
+P-2026-105,Green Infrastructure Design,Alameda County Public Works,Civil Infrastructure,T&M,S. Nakamura,240000.0,144320.45,95679.55,60.1,OK
+P-2026-106,Storm Drain Condition Assessment,City of Brentwood,Stormwater,T&M,D. Alvarez,320000.0,167228.09,152771.91,52.3,OK
+P-2026-107,Watershed Modeling Services,Contra Costa Flood Control,Water Resources,T&M,A. Reyes,120000.0,75677.5,44322.5,63.1,OK
+P-2026-108,Pump Station Rehabilitation,City of Livermore,Stormwater,Fixed Fee,M. Okafor,180000.0,124828.73,55171.27,69.3,OK
+P-2026-109,Flood Mitigation Feasibility,Zone 7 Water Agency,Stormwater,Cost Plus,A. Reyes,120000.0,144689.75,-24689.75,120.6,Over ceiling
+P-2026-110,Detention Basin Retrofit,City of San Ramon,Water Resources,T&M,A. Reyes,240000.0,201043.51,38956.49,83.8,OK
+P-2026-111,Culvert Replacement Design,Alameda County Public Works,Civil Infrastructure,T&M,S. Nakamura,240000.0,162658.5,77341.5,67.8,OK
+P-2026-112,Water Quality Monitoring Program,City of Brentwood,Stormwater,T&M,D. Alvarez,180000.0,169677.1,10322.9,94.3,Watch (>85%)

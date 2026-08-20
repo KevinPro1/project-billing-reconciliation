@@ -1,0 +1,61 @@
+project_id,project_name,client_name,practice_area,project_manager,contract_type,period,labor_category,exception_type,dollar_impact,direction,detail
+P-2026-109,Flood Mitigation Feasibility,Zone 7 Water Agency,Stormwater,A. Reyes,Cost Plus,—,—,Contract ceiling exceeded,-24689.75,Over-billed,"Billed $144,690 against $120,000 not-to-exceed (121%)"
+P-2026-112,Water Quality Monitoring Program,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-06,Subconsultant,Duplicate subconsultant invoice,-10627.5,Over-billed,"S-00033 repeats S-00032 ($10,628)"
+P-2026-112,Water Quality Monitoring Program,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-08,Principal,Unbilled hours,9435.0,Under-billed,"37.0 billable hrs logged, no invoice line issued"
+P-2026-111,Culvert Replacement Design,Alameda County Public Works,Civil Infrastructure,S. Nakamura,T&M,2026-07,Principal,Unbilled hours,8877.5,Under-billed,"33.5 billable hrs logged, no invoice line issued"
+P-2026-106,Storm Drain Condition Assessment,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-06,Subconsultant,Duplicate subconsultant invoice,-8759.46,Over-billed,"S-00018 repeats S-00017 ($8,759)"
+P-2026-112,Water Quality Monitoring Program,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-05,Senior Engineer,Unbilled hours,7885.0,Under-billed,"41.5 billable hrs logged, no invoice line issued"
+P-2026-102,Trash Capture Device Program,City of Livermore,Civil Infrastructure,S. Nakamura,T&M,2026-08,Subconsultant,Duplicate subconsultant invoice,-6819.67,Over-billed,"S-00014 repeats S-00013 ($6,820)"
+P-2026-111,Culvert Replacement Design,Alameda County Public Works,Civil Infrastructure,S. Nakamura,T&M,2026-02,Senior Engineer,Unbilled hours,5557.5,Under-billed,"28.5 billable hrs logged, no invoice line issued"
+P-2026-102,Trash Capture Device Program,City of Livermore,Civil Infrastructure,S. Nakamura,T&M,2026-07,Subconsultant,Duplicate subconsultant invoice,-4820.36,Over-billed,"S-00016 repeats S-00015 ($4,820)"
+P-2026-103,MS4 Permit Compliance Support,Zone 7 Water Agency,Stormwater,D. Alvarez,Fixed Fee,2026-01,Principal,Duplicate invoice line,-4505.0,Over-billed,Line IL-000094 repeats IL-000093 (17.0 hrs @ $265)
+P-2026-107,Watershed Modeling Services,Contra Costa Flood Control,Water Resources,A. Reyes,T&M,2026-04,CADD Technician,Duplicate invoice line,-4455.0,Over-billed,Line IL-000282 repeats IL-000281 (40.5 hrs @ $110)
+P-2026-107,Watershed Modeling Services,Contra Costa Flood Control,Water Resources,A. Reyes,T&M,2026-07,CADD Technician,Unbilled hours,4290.0,Under-billed,"39.0 billable hrs logged, no invoice line issued"
+P-2026-104,Creek Channel Hydraulic Study,City of San Ramon,Stormwater,J. Whitfield,Cost Plus,2026-03,Project Engineer,Unbilled hours,4160.0,Under-billed,"26.0 billable hrs logged, no invoice line issued"
+P-2026-104,Creek Channel Hydraulic Study,City of San Ramon,Stormwater,J. Whitfield,Cost Plus,2026-01,Project Engineer,Unbilled hours,4000.0,Under-billed,"25.0 billable hrs logged, no invoice line issued"
+P-2026-104,Creek Channel Hydraulic Study,City of San Ramon,Stormwater,J. Whitfield,Cost Plus,2026-05,Senior Engineer,Unbilled hours,3900.0,Under-billed,"20.0 billable hrs logged, no invoice line issued"
+P-2026-110,Detention Basin Retrofit,City of San Ramon,Water Resources,A. Reyes,T&M,2026-02,Project Engineer,Duplicate invoice line,-3762.5,Over-billed,Line IL-000371 repeats IL-000370 (21.5 hrs @ $175)
+P-2026-101,Stormwater Master Plan Update,Contra Costa Flood Control,Water Resources,D. Alvarez,T&M,2026-08,Senior Engineer,Duplicate invoice line,-3705.0,Over-billed,Line IL-000050 repeats IL-000049 (19.0 hrs @ $195)
+P-2026-112,Water Quality Monitoring Program,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-03,Subconsultant,Duplicate subconsultant invoice,-3677.58,Over-billed,"S-00037 repeats S-00036 ($3,678)"
+P-2026-112,Water Quality Monitoring Program,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-08,Subconsultant,Duplicate subconsultant invoice,-3429.35,Over-billed,"S-00035 repeats S-00034 ($3,429)"
+P-2026-102,Trash Capture Device Program,City of Livermore,Civil Infrastructure,S. Nakamura,T&M,2026-02,Senior Engineer,Unbilled hours,3120.0,Under-billed,"16.0 billable hrs logged, no invoice line issued"
+P-2026-104,Creek Channel Hydraulic Study,City of San Ramon,Stormwater,J. Whitfield,Cost Plus,2026-01,Admin,Duplicate invoice line,-3000.0,Over-billed,Line IL-000138 repeats IL-000137 (37.5 hrs @ $80)
+P-2026-109,Flood Mitigation Feasibility,Zone 7 Water Agency,Stormwater,A. Reyes,Cost Plus,2026-05,Staff Engineer,Unbilled hours,2700.0,Under-billed,"20.0 billable hrs logged, no invoice line issued"
+P-2026-109,Flood Mitigation Feasibility,Zone 7 Water Agency,Stormwater,A. Reyes,Cost Plus,2026-02,Staff Engineer,Unbilled hours,2700.0,Under-billed,"20.0 billable hrs logged, no invoice line issued"
+P-2026-101,Stormwater Master Plan Update,Contra Costa Flood Control,Water Resources,D. Alvarez,T&M,2026-08,Admin,Duplicate invoice line,-2625.0,Over-billed,Line IL-000044 repeats IL-000043 (35.0 hrs @ $75)
+P-2026-104,Creek Channel Hydraulic Study,City of San Ramon,Stormwater,J. Whitfield,Cost Plus,2026-04,Senior Engineer,Unbilled hours,2535.0,Under-billed,"13.0 billable hrs logged, no invoice line issued"
+P-2026-103,MS4 Permit Compliance Support,Zone 7 Water Agency,Stormwater,D. Alvarez,Fixed Fee,2026-05,Senior Engineer,Unbilled hours,2535.0,Under-billed,"13.0 billable hrs logged, no invoice line issued"
+P-2026-112,Water Quality Monitoring Program,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-08,Senior Engineer,Rate mismatch,2490.0,Under-billed,"Billed $130/hr, contract rate $190/hr"
+P-2026-103,MS4 Permit Compliance Support,Zone 7 Water Agency,Stormwater,D. Alvarez,Fixed Fee,2026-08,Project Engineer,Unbilled hours,2475.0,Under-billed,"15.0 billable hrs logged, no invoice line issued"
+P-2026-111,Culvert Replacement Design,Alameda County Public Works,Civil Infrastructure,S. Nakamura,T&M,2026-04,Principal,Hours billed exceed hours logged,-2358.5,Over-billed,Billed 45.4 hrs against 36.5 hrs logged
+P-2026-106,Storm Drain Condition Assessment,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-04,Principal,Unbilled hours,2295.0,Under-billed,"9.0 billable hrs logged, no invoice line issued"
+P-2026-106,Storm Drain Condition Assessment,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-05,Principal,Unbilled hours,2295.0,Under-billed,"9.0 billable hrs logged, no invoice line issued"
+P-2026-102,Trash Capture Device Program,City of Livermore,Civil Infrastructure,S. Nakamura,T&M,2026-02,CADD Technician,Rate mismatch,-2247.5,Over-billed,"Billed $255/hr, contract rate $100/hr"
+P-2026-106,Storm Drain Condition Assessment,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-01,CADD Technician,Rate mismatch,-2015.0,Over-billed,"Billed $255/hr, contract rate $100/hr"
+P-2026-112,Water Quality Monitoring Program,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-04,Analyst,Unbilled hours,1840.0,Under-billed,"16.0 billable hrs logged, no invoice line issued"
+P-2026-109,Flood Mitigation Feasibility,Zone 7 Water Agency,Stormwater,A. Reyes,Cost Plus,2026-07,Analyst,Rate mismatch,-1840.0,Over-billed,"Billed $195/hr, contract rate $115/hr"
+P-2026-109,Flood Mitigation Feasibility,Zone 7 Water Agency,Stormwater,A. Reyes,Cost Plus,2026-01,Staff Engineer,Rate mismatch,1740.0,Under-billed,"Billed $75/hr, contract rate $135/hr"
+P-2026-111,Culvert Replacement Design,Alameda County Public Works,Civil Infrastructure,S. Nakamura,T&M,2026-06,Analyst,Unbilled hours,1705.0,Under-billed,"15.5 billable hrs logged, no invoice line issued"
+P-2026-101,Stormwater Master Plan Update,Contra Costa Flood Control,Water Resources,D. Alvarez,T&M,2026-04,Principal,Rate mismatch,1620.0,Under-billed,"Billed $75/hr, contract rate $255/hr"
+P-2026-105,Green Infrastructure Design,Alameda County Public Works,Civil Infrastructure,S. Nakamura,T&M,2026-08,Analyst,Rate mismatch,-1575.0,Over-billed,"Billed $165/hr, contract rate $115/hr"
+P-2026-104,Creek Channel Hydraulic Study,City of San Ramon,Stormwater,J. Whitfield,Cost Plus,2026-06,CADD Technician,Duplicate invoice line,-1470.0,Over-billed,Line IL-000166 repeats IL-000165 (14.0 hrs @ $105)
+P-2026-104,Creek Channel Hydraulic Study,City of San Ramon,Stormwater,J. Whitfield,Cost Plus,2026-06,Principal,Hours billed exceed hours logged,-1351.5,Over-billed,Billed 21.1 hrs against 16.0 hrs logged
+P-2026-105,Green Infrastructure Design,Alameda County Public Works,Civil Infrastructure,S. Nakamura,T&M,2026-01,Analyst,Rate mismatch,-1300.0,Over-billed,"Billed $165/hr, contract rate $115/hr"
+P-2026-108,Pump Station Rehabilitation,City of Livermore,Stormwater,M. Okafor,Fixed Fee,2026-03,Principal,Rate mismatch,1260.0,Under-billed,"Billed $195/hr, contract rate $255/hr"
+P-2026-106,Storm Drain Condition Assessment,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-05,Project Engineer,Hours billed exceed hours logged,-1023.0,Over-billed,Billed 30.2 hrs against 24.0 hrs logged
+P-2026-105,Green Infrastructure Design,Alameda County Public Works,Civil Infrastructure,S. Nakamura,T&M,2026-03,Principal,Hours billed exceed hours logged,-969.0,Over-billed,Billed 23.8 hrs against 20.0 hrs logged
+P-2026-107,Watershed Modeling Services,Contra Costa Flood Control,Water Resources,A. Reyes,T&M,2026-04,Staff Engineer,Unbilled hours,910.0,Under-billed,"7.0 billable hrs logged, no invoice line issued"
+P-2026-109,Flood Mitigation Feasibility,Zone 7 Water Agency,Stormwater,A. Reyes,Cost Plus,2026-06,Principal,Rate mismatch,810.0,Under-billed,"Billed $115/hr, contract rate $250/hr"
+P-2026-104,Creek Channel Hydraulic Study,City of San Ramon,Stormwater,J. Whitfield,Cost Plus,2026-05,Principal,Hours billed exceed hours logged,-742.0,Over-billed,Billed 14.8 hrs against 12.0 hrs logged
+P-2026-108,Pump Station Rehabilitation,City of Livermore,Stormwater,M. Okafor,Fixed Fee,2026-06,Admin,Rate mismatch,-680.0,Over-billed,"Billed $255/hr, contract rate $85/hr"
+P-2026-103,MS4 Permit Compliance Support,Zone 7 Water Agency,Stormwater,D. Alvarez,Fixed Fee,2026-06,Senior Engineer,Rate mismatch,640.0,Under-billed,"Billed $115/hr, contract rate $195/hr"
+P-2026-104,Creek Channel Hydraulic Study,City of San Ramon,Stormwater,J. Whitfield,Cost Plus,2026-02,Admin,Hours billed exceed hours logged,-552.0,Over-billed,Billed 32.4 hrs against 25.5 hrs logged
+P-2026-105,Green Infrastructure Design,Alameda County Public Works,Civil Infrastructure,S. Nakamura,T&M,2026-05,Principal,Hours billed exceed hours logged,-408.0,Over-billed,Billed 6.6 hrs against 5.0 hrs logged
+P-2026-106,Storm Drain Condition Assessment,City of Brentwood,Stormwater,D. Alvarez,T&M,2026-03,Project Engineer,Unbilled hours,330.0,Under-billed,"2.0 billable hrs logged, no invoice line issued"
+P-2026-108,Pump Station Rehabilitation,City of Livermore,Stormwater,M. Okafor,Fixed Fee,2026-02,CADD Technician,Rate mismatch,-330.0,Over-billed,"Billed $115/hr, contract rate $100/hr"
+P-2026-110,Detention Basin Retrofit,City of San Ramon,Water Resources,A. Reyes,T&M,2026-03,Project Engineer,Hours billed exceed hours logged,-280.0,Over-billed,Billed 8.6 hrs against 7.0 hrs logged
+P-2026-108,Pump Station Rehabilitation,City of Livermore,Stormwater,M. Okafor,Fixed Fee,2026-03,CADD Technician,Hours billed exceed hours logged,-270.0,Over-billed,Billed 10.7 hrs against 8.0 hrs logged
+P-2026-108,Pump Station Rehabilitation,City of Livermore,Stormwater,M. Okafor,Fixed Fee,2026-05,Admin,Hours billed exceed hours logged,-170.0,Over-billed,Billed 9.5 hrs against 7.5 hrs logged
+P-2026-110,Detention Basin Retrofit,City of San Ramon,Water Resources,A. Reyes,T&M,2026-01,Admin,Hours billed exceed hours logged,-136.0,Over-billed,Billed 7.1 hrs against 5.5 hrs logged
+P-2026-102,Trash Capture Device Program,City of Livermore,Civil Infrastructure,S. Nakamura,T&M,2026-08,CADD Technician,Hours billed exceed hours logged,-110.0,Over-billed,Billed 7.1 hrs against 6.0 hrs logged
+P-2026-110,Detention Basin Retrofit,City of San Ramon,Water Resources,A. Reyes,T&M,2026-04,Analyst,Rate mismatch,55.0,Under-billed,"Billed $105/hr, contract rate $110/hr"
